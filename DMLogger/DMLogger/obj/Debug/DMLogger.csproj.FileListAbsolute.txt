@@ -1,0 +1,8 @@
+C:\Users\120132\source\repos\DMLogger\DMLogger\bin\Debug\DMLogger.exe.config
+C:\Users\120132\source\repos\DMLogger\DMLogger\bin\Debug\DMLogger.exe
+C:\Users\120132\source\repos\DMLogger\DMLogger\bin\Debug\DMLogger.pdb
+C:\Users\120132\source\repos\DMLogger\DMLogger\obj\Debug\DMLogger.csproj.CoreCompileInputs.cache
+C:\Users\120132\source\repos\DMLogger\DMLogger\obj\Debug\DMLogger.exe
+C:\Users\120132\source\repos\DMLogger\DMLogger\obj\Debug\DMLogger.pdb
+C:\Users\120132\source\repos\DMLogger\DMLogger\bin\Debug\Logger.config
+C:\Users\120132\source\repos\DMLogger\DMLogger\obj\Debug\DMLogger.csproj.AssemblyReference.cache

@@ -1,0 +1,26 @@
+2026-04-03 12:18:53 [INFO] Application started
+2026-04-03 12:18:53 [INFO] User Amar logged in
+2026-04-03 12:20:18 [ERROR] Calculation error
+Message: Attempted to divide by zero.
+StackTrace:    at DMLogger.Program.Main(String[] args) in C:\Users\120132\source\repos\DMLogger\DMLogger\Program.cs:line 20
+
+2026-04-03 16:03:01 [INFO] Application started
+2026-04-03 16:06:06 [INFO] Application started
+2026-04-03 16:06:07 [INFO] User Amar logged in
+2026-04-03 16:06:10 [ERROR] Calculation error
+Message: Attempted to divide by zero.
+StackTrace:    at DMLogger.Program.Main(String[] args) in C:\Users\120132\source\repos\DMLogger\DMLogger\Program.cs:line 22
+
+2026-04-03 16:06:57 [INFO] Application started
+2026-04-03 16:06:57 [INFO] User Amar logged in
+2026-04-03 16:07:00 [ERROR] Calculation error
+Message: Attempted to divide by zero.
+StackTrace:    at DMLogger.Program.Main(String[] args) in C:\Users\120132\source\repos\DMLogger\DMLogger\Program.cs:line 22
+
+2026-04-03 16:07:09 [INFO] Application started
+2026-04-03 18:02:41 [INFO] Application started
+2026-04-03 18:02:41 [INFO] User Amar logged in
+2026-04-03 18:03:22 [ERROR] Calculation error
+Message: Attempted to divide by zero.
+StackTrace:    at DMLogger.Program.Main(String[] args) in C:\Users\120132\source\repos\DMLogger\DMLogger\Program.cs:line 22
+
